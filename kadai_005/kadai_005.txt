@@ -1,1 +1,11 @@
-
+cd C:\Users\Oonak
+mkdir git_challenge
+cd git_challenge
+git init
+New-Item hello_world.txt
+git add hello_world.txt
+git commit -m "Add Hello world"
+echo こんにちは、世界！ >> hello_world.txt
+git add hello_world.txt
+git commit -m "Add Japanese line"
+git log --oneline
